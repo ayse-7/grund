@@ -1,0 +1,34 @@
+/* style.css - Lägg din CSS här */
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #fccdf7;
+    margin: 0;
+    padding: 0;
+}
+
+article,
+footer {
+    background-color: #acd7f5;
+    /* En annan ljus färg */
+    width: 95%;
+    margin: 25px auto;
+    border-radius: 20px;
+}
+
+a {
+    color: #00796b;
+    /* Mörkare färg än bakgrunden */
+    text-decoration: none;
+    /* Tar bort understrecket */
+}
+
+a:hover {
+    text-decoration: underline;
+    /* Understreck visas vid hover */
+}
+
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
